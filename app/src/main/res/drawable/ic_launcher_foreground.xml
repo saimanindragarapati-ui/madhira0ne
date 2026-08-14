@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.666"
+        android:scaleY="0.666">
+        <!-- Marketplace bag base with glowing badge and letter mark -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,36 L84,36 L78,92 C77.5,96 74,99 70,99 L38,99 C34,99 30.5,96 30,92 L24,36 Z" />
+        <!-- Bag Handles -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:pathData="M38,36 C38,20 70,20 70,36" />
+        <!-- Dynamic Fast Delivery Thunderbolt / Wing mark inside -->
+        <path
+            android:fillColor="#FF6D00"
+            android:pathData="M56,44 L40,66 L52,66 L48,88 L68,62 L54,62 Z" />
+        <!-- Badge dot -->
+        <path
+            android:fillColor="#00E676"
+            android:pathData="M76,38 A6,6 0 1,1 76,37.99 Z" />
+    </group>
+</vector>

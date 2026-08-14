@@ -1,0 +1,6 @@
+{
+  "name": "Madhira One",
+  "description": "Hyperlocal marketplace and delivery ecosystem for food, grocery, medicines, shopping, services, workers, and machinery in Madhira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
